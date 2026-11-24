@@ -36,12 +36,12 @@ for i in range (0,1):
 
 print()
 
-input("Enter a destination to search: ")
+search = input(str("Enter a destination to search: "))
 print()
 
 time.sleep(1)
 
-if destinations[1] and destinations[2] and destinations[3] in destinations:
+if search in destinations:
   print("The destination you searched for is on the list!")
 else:
   print("The destination you searched for is NOT on the list!")
@@ -69,8 +69,3 @@ time.sleep(1)
 print("Thank you.")
 
   
-
-
-
-  
-
