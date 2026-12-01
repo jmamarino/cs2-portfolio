@@ -1,4 +1,4 @@
-1# cs2-portfolio
+# cs2-portfolio
 ## James Matthew A. Mariño
 ## 8-Dahlia
 
@@ -27,6 +27,8 @@
 >[programmingexercises1 (folder)](q2/programmingexercises1)
 
 >[programmingexercises2.py](q2/programmingexercises2.py)
+
+>[programmingexercises3.py](q2/programmingexercises3.py)
 
 
 
